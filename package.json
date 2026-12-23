@@ -5,14 +5,8 @@
     "packages/*"
   ],
   "scripts": {
-    "install": "lerna link",
-    "clean": "lerna clean --yes",
-    "build": "lerna run --no-prefix --scope utterances-react --parallel build",
-    "start": "lerna bootstrap && lerna run --no-prefix --scope utterances-react--demo --parallel start",
-    "storybook": "lerna bootstrap && lerna run --no-prefix --scope utterances-react--storybook --parallel storybook"
-  },
-  "devDependencies": {
-    "lerna": "3.20.2"
+    "build": "npm run build --workspace=utterances-react",
+    "start": "npm run start --workspace=utterances-react--demo"
   },
   "repository": "https://github.com/wicksome/utterances-react",
   "license": "MIT"

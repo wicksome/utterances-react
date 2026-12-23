@@ -4,8 +4,8 @@ var HtmlWebPackPlugin = require("html-webpack-plugin")
 module.exports = {
   entry: "./src/index.js",
   output: {
-    path: __dirname,
-    filename: "./dist/bundle.js",
+    path: path.join(__dirname, "dist"),
+    filename: "bundle.js",
   },
   module: {
     rules: [
@@ -24,11 +24,11 @@ module.exports = {
   plugins: [
     new HtmlWebPackPlugin({
       template: "./src/index.html",
-      filename: "./dist/index.html",
+      filename: "index.html",
     }),
   ],
   devServer: {
-    contentBase: path.join(__dirname, "dist"),
+    static: path.join(__dirname, "dist"),
     compress: true,
     port: 9000,
   },
