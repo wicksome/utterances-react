@@ -1,5 +1,5 @@
 import React, { useEffect } from "react"
-import { css } from "emotion"
+import { css } from "@emotion/css"
 
 export default ({
   repo,
