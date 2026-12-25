@@ -9,5 +9,8 @@
     "start": "npm run start --workspace=utterances-react--demo"
   },
   "repository": "https://github.com/wicksome/utterances-react",
-  "license": "MIT"
+  "license": "MIT",
+  "overrides": {
+    "domutils": "^3.2.2"
+  }
 }
